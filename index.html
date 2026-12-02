@@ -1,202 +1,240 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio</title>
-    <!-- Ícones -->
-    <link rel="icon" href="img/logo.png" type="image/x-icon">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
-        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Estilos -->
+    <meta name="description" content="Portfólio de Emily Birschner — desenvolvimento, automação de processos e integração de sistemas.">
+    <title>Emily Birschner | Desenvolvimento & Automação</title>
+    <link rel="icon" href="img/logo.png" type="image/png">
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div class="container">
-        <div class="navbar-container">
-            <nav>
-                <a href="#">
-                    <img src="img/logo.png" alt="Logomarca" class="logo">
-                </a>
-                <ul class="navbar-items">
-                    <li>
-                        <a href="#sobre">Sobre</a>
-                    </li>
-                    <li>
-                        <a href="#projetos">Projetos</a>
-                    </li>
-                    <li>
-                        <a href="#contato">Contato</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-        <main>
-            <div class="main-banner" id="sobre">
-                <h1>Olá, sou a Emily</h1>
-                <p>Desenvolvedora com experiência em JavaScript, HTML, CSS e Wix Code (Velo by Wix), atualmente
-                    aprofundando conhecimentos em Java e desenvolvimento back-end.
-                    Atuo na criação de soluções web personalizadas, automação de processos e integração com APIs e
-                    bancos de dados. Tenho experiência com bibliotecas como PDFMake, pdf-lib e SDKs para upload de
-                    arquivos, além do uso de dados externos em sistemas públicos.
-                    Sou prática, detalhista e gosto de desenvolver aplicações funcionais, com foco em performance e
-                    usabilidade.</p>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <header class="navbar-container">
+        <nav class="shell navbar" aria-label="Navegação principal">
+            <a href="#inicio" class="brand" aria-label="Emily Birschner — início">
+                <img src="img/logo.png" alt="" class="logo" width="42" height="42">
+                <span>emily<span class="brand-accent">.dev</span></span>
+            </a>
+            <ul class="navbar-items">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a class="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <!-- Apresentação -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="shell hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow"><span class="status-dot"></span> Desenvolvimento & automação</p>
+                    <h1 id="hero-title">Olá, sou a Emily<span class="accent">.</span></h1>
+                    <p class="hero-lead">Conecto sistemas, automatizo processos e transformo dados em soluções.</p>
+                    <p class="hero-description">Sou Analista de Automação Júnior e atuo no desenvolvimento de soluções que integram APIs, aplicações e regras de negócio, com foco em processos confiáveis e funcionais.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+                        <a class="btn btn-secondary" href="#contato">Entre em contato</a>
+                    </div>
+                    <p class="hero-meta">JavaScript <span>·</span> n8n <span>·</span> APIs REST <span>·</span> SQL</p>
+                </div>
+                <div class="workflow-panel" aria-label="Exemplo ilustrativo: uma API envia dados para tratamento, validação e automação.">
+                    <div class="panel-header"><span><span class="panel-dots" aria-hidden="true"><i></i><i></i><i></i></span> workflow.json</span><span class="panel-label">INTEGRAÇÃO</span></div>
+                    <div class="workflow-body" aria-hidden="true">
+                        <div class="workflow-caption">// do dado à solução</div>
+                        <div class="workflow-node"><span class="node-icon">{ }</span><div><strong>Entrada de dados</strong><small>API / Webhook</small></div><span class="node-index">01</span></div>
+                        <div class="workflow-line"></div>
+                        <div class="workflow-node"><span class="node-icon">&lt;/&gt;</span><div><strong>Tratamento e validação</strong><small>JavaScript / Regras de negócio</small></div><span class="node-index">02</span></div>
+                        <div class="workflow-line"></div>
+                        <div class="workflow-node"><span class="node-icon">⇄</span><div><strong>Integração e entrega</strong><small>Automação / Sistemas</small></div><span class="node-index">03</span></div>
+                        <div class="workflow-caption workflow-end"><span class="status-dot"></span> Processos conectados.</div>
+                    </div>
+                </div>
             </div>
-            <section class="services-container">
-                <ul>
-                    <li>
-                        <i class="fa-solid fa-brain"></i>
-                        <h3>Curiosa por natureza</h3>
-                        <p>Tenho uma postura investigativa diante de desafios: gosto de compreender os processos,
-                            questionar padrões e explorar alternativas que tragam valor real. A curiosidade me move a
-                            aprender continuamente, experimentar novas abordagens e aplicar o que aprendo de forma
-                            estratégica e funcional.</p>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-puzzle-piece"></i>
-                        <h3>Resolução de problemas</h3>
-                        <p>Trabalho com foco em identificar a causa dos problemas e propor soluções práticas, que façam
-                            sentido no contexto do projeto. Estruturo o raciocínio de forma lógica, divido tarefas
-                            complexas em etapas claras e busco sempre entregar resultados que resolvam, de fato, a
-                            necessidade apresentada.
+        </section>
 
-                        </p>
-                    </li>
-                    <li>
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <h3>Detalhista</h3>
-                        <p>Acredito que qualidade se constrói nos detalhes. Tenho atenção especial à estrutura do
-                            código, à clareza das informações e à consistência visual e funcional de cada entrega. Meu
-                            objetivo é garantir que cada projeto seja bem executado, com acabamento técnico e visual à
-                            altura do que o cliente espera.</p>
-                    </li>
-                </ul>
-            </section>
-            <section class="projetos" id="projetos">
-                <h2>Projetos Realizados </h2>
-                <p>Aqui estão alguns dos projetos que já tirei do papel. É só clicar pra dar uma olhada!</p>
+        <!-- Sobre e tecnologias -->
+        <section class="section" id="sobre" aria-labelledby="about-title">
+            <div class="shell about-grid">
+                <div>
+                    <p class="section-kicker">01 / Sobre mim</p>
+                    <h2 id="about-title">Curiosidade que vira solução.</h2>
+                    <p>Minha trajetória começou no desenvolvimento web e evoluiu para a automação de processos e a integração de sistemas. Gosto de entender como as coisas funcionam, investigar a origem dos problemas e construir soluções que façam sentido no dia a dia.</p>
+                    <p>Curso Análise e Desenvolvimento de Sistemas e continuo aprofundando meus conhecimentos em programação e desenvolvimento back-end. Acredito em código claro, atenção aos detalhes e melhoria contínua.</p>
+                </div>
+                <div class="stack-panel">
+                    <h3>Minha caixa de ferramentas</h3>
+                    <div class="stack-group">
+                        <p>Desenvolvimento</p>
+                        <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SQL</li></ul>
+                    </div>
+                    <div class="stack-group">
+                        <p>Automação e integração</p>
+                        <ul class="tags"><li>n8n</li><li>APIs REST</li><li>Webhooks</li><li>JSON</li><li>Postman</li></ul>
+                    </div>
+                    <div class="stack-group">
+                        <p>Ferramentas e ambiente</p>
+                        <ul class="tags"><li>Git / GitHub</li><li>PostgreSQL</li><li>Linux</li><li>Docker</li></ul>
+                    </div>
+                    <div class="stack-group">
+                        <p>Em desenvolvimento</p>
+                        <ul class="tags"><li>Java</li><li>Python</li><li>Back-end</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atuação profissional: sem dados de empresas ou clientes -->
+        <section class="section experience" id="experiencia" aria-labelledby="experience-title">
+            <div class="shell">
+                <div class="section-heading">
+                    <p class="section-kicker">02 / Experiência na prática</p>
+                    <h2 id="experience-title">O que desenvolvo no dia a dia.</h2>
+                    <p>Algumas das frentes em que atuo profissionalmente, da análise do problema à entrega da solução.</p>
+                </div>
+                <div class="experience-grid">
+                    <article class="experience-card">
+                        <span class="experience-icon" aria-hidden="true">⇄</span>
+                        <span class="card-number">01</span>
+                        <h3>Automação de processos</h3>
+                        <p>Desenvolvimento de fluxos que reduzem tarefas manuais, aplicam regras de negócio e conectam diferentes etapas de um processo.</p>
+                        <ul class="tags compact"><li>n8n</li><li>JavaScript</li></ul>
+                    </article>
+                    <article class="experience-card">
+                        <span class="experience-icon" aria-hidden="true">{ }</span>
+                        <span class="card-number">02</span>
+                        <h3>Integração entre sistemas</h3>
+                        <p>Consumo de APIs, webhooks, transformação de dados e sincronização de informações entre plataformas.</p>
+                        <ul class="tags compact"><li>REST</li><li>JSON</li><li>Webhooks</li></ul>
+                    </article>
+                    <article class="experience-card">
+                        <span class="experience-icon" aria-hidden="true">✓</span>
+                        <span class="card-number">03</span>
+                        <h3>Validação e confiabilidade</h3>
+                        <p>Conferência de dados, tratamento de divergências, reprocessamento controlado e notificações de falhas em processos automatizados.</p>
+                        <ul class="tags compact"><li>Regras de negócio</li><li>Validação</li></ul>
+                    </article>
+                    <article class="experience-card">
+                        <span class="experience-icon" aria-hidden="true">▤</span>
+                        <span class="card-number">04</span>
+                        <h3>Dados e relatórios</h3>
+                        <p>Coleta e consolidação de informações de diferentes fontes, cálculo de indicadores e geração automatizada de relatórios e documentos PDF.</p>
+                        <ul class="tags compact"><li>SQL</li><li>HTML</li><li>PDF</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos pessoais: links e imagens existentes -->
+        <section class="section projetos" id="projetos" aria-labelledby="projects-title">
+            <div class="shell">
+                <div class="section-heading">
+                    <p class="section-kicker">03 / Projetos pessoais</p>
+                    <h2 id="projects-title">Ideias que viraram código.</h2>
+                    <p>Aplicações que desenvolvi para explorar tecnologias, praticar conceitos e resolver pequenas necessidades do cotidiano. Todos os projetos abaixo têm acesso à demonstração original.</p>
+                </div>
                 <div class="projetos-container">
-                    <div class="card-projeto">
+                    <article class="card-projeto">
+                        <a class="project-image" href="https://emily.dev.br/clima/" target="_blank" rel="noopener noreferrer" aria-label="Abrir App de Clima em nova aba"><img src="img/app-clima.png" alt="Ilustração de aplicativo de previsão do tempo" loading="lazy" decoding="async"></a>
                         <div class="card-content">
-                            <h3>Projeto de App de Clima</h3>
-                            <p>Aplicativo web desenvolvido com HTML, CSS e JavaScript para exibir informações climáticas
-                                em
-                                tempo real. Através da integração com a API gratuita da OpenWeatherMap, o usuário pode
-                                pesquisar qualquer cidade e visualizar dados como temperatura, condição do tempo,
-                                umidade e
-                                velocidade
-                                do vento de forma simples e rápida.</p>
+                            <p class="project-category">Consumo de API</p>
+                            <h3>App de Clima</h3>
+                            <p>Consulta de informações climáticas em tempo real por cidade, com temperatura, umidade, condições do tempo e velocidade do vento.</p>
+                            <ul class="tags compact"><li>JavaScript</li><li>OpenWeatherMap</li></ul>
+                            <a class="project-link" href="https://emily.dev.br/clima/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
                         </div>
-                        <a href="https://emily.dev.br/clima/" target="_blank">
-                            <img src="img/app-clima.png" alt="App de clima">
-                        </a>
-                    </div>
-
-                    <div class="card-projeto">
+                    </article>
+                    <article class="card-projeto">
+                        <a class="project-image" href="https://emily.dev.br/todo/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Checklist em nova aba"><img src="img/app-checklist.png" alt="Ilustração de uma lista de tarefas" loading="lazy" decoding="async"></a>
                         <div class="card-content">
-                            <h3>Projeto de Checklist</h3>
-                            <p>Aplicativo web criado com HTML, CSS e JavaScript para gerenciamento de tarefas. Permite
-                                adicionar novas atividades, marcar como concluídas ou pendentes e excluir tarefas da
-                                lista.
-                                O projeto utiliza Local Storage para salvar os dados no navegador, garantindo que a
-                                lista
-                                permaneça disponível mesmo após fechar ou atualizar a página.</p>
+                            <p class="project-category">Persistência de dados</p>
+                            <h3>Checklist</h3>
+                            <p>Gerenciador de tarefas com criação, conclusão e exclusão de atividades, mantendo os dados salvos no navegador.</p>
+                            <ul class="tags compact"><li>JavaScript</li><li>Local Storage</li></ul>
+                            <a class="project-link" href="https://emily.dev.br/todo/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
                         </div>
-                        <a href="https://emily.dev.br/todo/" target="_blank">
-                            <img src="img/app-checklist.png" alt="To-do List">
-                        </a>
-                    </div>
-
-                    <div class="card-projeto">
+                    </article>
+                    <article class="card-projeto">
+                        <a class="project-image" href="https://emily.dev.br/geradorCurriculos/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Gerador de Currículos em nova aba"><img src="img/gerador_curriculos.png" alt="Ilustração de um currículo digital" loading="lazy" decoding="async"></a>
                         <div class="card-content">
-                            <h3>Projeto de Gerador de Currículos</h3>
-                            <p>Aplicativo web desenvolvido com HTML, CSS e JavaScript para gerar currículos
-                                personalizados. O usuário preenche seus
-                                dados, adiciona experiências e habilidades, e o sistema gera um PDF pronto para
-                                download. As informações são salvas
-                                automaticamente no navegador, facilitando edições futuras.</p>
+                            <p class="project-category">Geração de documentos</p>
+                            <h3>Gerador de Currículos</h3>
+                            <p>Criação de currículos personalizados com dados, experiências e habilidades, exportação em PDF e armazenamento local.</p>
+                            <ul class="tags compact"><li>JavaScript</li><li>PDF</li><li>Local Storage</li></ul>
+                            <a class="project-link" href="https://emily.dev.br/geradorCurriculos/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
                         </div>
-                        <a href="https://emily.dev.br/geradorCurriculos/" target="_blank">
-                            <img src="img/gerador_curriculos.png" alt="Gerador de Currículos">
-                        </a>
-
-                    </div>
-                    <div class="card-projeto">
+                    </article>
+                    <article class="card-projeto">
+                        <a class="project-image" href="https://emily.dev.br/qrcode/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Gerador de QR Code em nova aba"><img src="img/gerador-qrcode.png" alt="Ilustração de um QR Code" loading="lazy" decoding="async"></a>
                         <div class="card-content">
-                            <h3>Projeto de Gerador de QR Code</h3>
-                            <p>Aplicativo web construído com HTML, CSS e JavaScript para gerar e baixar QR Codes tanto em JPG, quanto em PDF a partir de qualquer texto ou link. O projeto integra bibliotecas externas e foca na experiência do utilizador, visual dinâmico e interações fluidas.</p>
+                            <p class="project-category">Ferramenta web</p>
+                            <h3>Gerador de QR Code</h3>
+                            <p>Geração de QR Codes a partir de textos ou links, com visualização dinâmica e download nos formatos JPG e PDF.</p>
+                            <ul class="tags compact"><li>JavaScript</li><li>QR Code</li><li>PDF</li></ul>
+                            <a class="project-link" href="https://emily.dev.br/qrcode/" target="_blank" rel="noopener noreferrer">Acessar projeto <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
                         </div>
-                        <a href="https://emily.dev.br/qrcode/" target="_blank">
-                            <img src="img/gerador-qrcode.png" alt="Gerador QR Code">
-                        </a>
-
-                    </div>
+                    </article>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="contact-container" id="contato">
-                <h2>Fale comigo</h2>
-                <p>Preencha o formulário e entrarei em contato com você em breve</p>
+        <!-- Contato: integração original preservada -->
+        <section class="contact-container" id="contato">
+            <h2>Fale comigo</h2>
+            <p>Preencha o formulário e entrarei em contato com você em breve</p>
 
-                <form action="https://formsubmit.co/emilyb.oliveira@hotmail.com" method="POST">
-                    <input type="text" name="_honey" style="display:none">
-                    <input type="hidden" name="_captcha" value="false">
+            <form action="https://formsubmit.co/emilyb.oliveira@hotmail.com" method="POST">
+                <input type="text" name="_honey" style="display:none">
+                <input type="hidden" name="_captcha" value="false">
 
-                    <input type="text" name="name" id="name" placeholder="Seu nome" required>
-                    <input type="email" name="email" id="email" placeholder="Seu email" required>
-                    <textarea name="message" id="message" placeholder="Conte um pouco sobre o que você precisa…"
-                        required></textarea>
+                <input type="text" name="name" id="name" placeholder="Seu nome" aria-label="Seu nome" required>
+                <input type="email" name="email" id="email" placeholder="Seu email" aria-label="Seu email" required>
+                <textarea name="message" id="message" placeholder="Conte um pouco sobre o que você precisa…" aria-label="Sua mensagem" required></textarea>
 
+                <input type="submit" value="Enviar">
+            </form>
 
-                    <input type="submit" value="Enviar">
-                </form>
+            <div id="form-alert" class="form-alert hidden" role="status">
+                Obrigada! Sua mensagem foi enviada com sucesso!
+            </div>
+        </section>
+    </main>
 
-                <div id="form-alert" class="form-alert hidden">
-                    Obrigada! Sua mensagem foi enviada com sucesso!
-                </div>
-            </section>
+    <footer>
+        <div class="shell footer-content">
+            <p>© 2026 Emily Birschner</p>
+            <a href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
 
-            <script>
-                const form = document.querySelector('form');
-                const alertBox = document.getElementById('form-alert');
+    <script>
+        const form = document.querySelector('form');
+        const alertBox = document.getElementById('form-alert');
 
-                form.addEventListener('submit', function (e) {
-                    e.preventDefault();
-                    const formData = new FormData(form);
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const formData = new FormData(form);
 
-                    fetch(form.action, {
-                        method: "POST",
-                        body: formData,
-                    }).then(response => {
-                        if (response.ok) {
-                            alertBox.classList.remove('hidden');
-                            form.reset();
+            fetch(form.action, {
+                method: "POST",
+                body: formData,
+            }).then(response => {
+                if (response.ok) {
+                    alertBox.classList.remove('hidden');
+                    form.reset();
 
-
-                            setTimeout(() => {
-                                alertBox.classList.add('hidden');
-                            }, 10000);
-                        } else {
-                            alert("Erro ao enviar. Tente novamente.");
-                        }
-                    }).catch(error => {
-                        alert("Erro de conexão. Verifique sua internet.");
-                    });
-                });
-            </script>
-
-
-        </main>
-        <footer>
-            Emily Birschner @ 2025
-        </footer>
-    </div>
-
+                    setTimeout(() => {
+                        alertBox.classList.add('hidden');
+                    }, 10000);
+                } else {
+                    alert("Erro ao enviar. Tente novamente.");
+                }
+            }).catch(error => {
+                alert("Erro de conexão. Verifique sua internet.");
+            });
+        });
+    </script>
 </body>
-
 </html>
